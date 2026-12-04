@@ -1,18 +1,22 @@
 # Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
+*.log
 
-# Virtual environments
+# Environment
+.env
 .venv/
 .venv_clean/
 
-# Output
+# Runtime Output & Uploads
 output/
 uploads/
 
-# AI Models
+# AI Models (3 trọng số chuẩn trong app/models/ được quản lý qua Git / Git LFS)
 app/models/*.pt
 app/models/*.pth
+
 # IDE
 .vscode/
 .idea/

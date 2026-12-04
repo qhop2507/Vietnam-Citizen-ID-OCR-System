@@ -65,6 +65,14 @@ FIELD_CONF = 0.40
 
 PADDING = 5
 
+CARD_WIDTH = 1280
+CARD_HEIGHT = 808
+MIN_CARD_SOURCE_WIDTH = 240
+
+NON_OCR_FIELDS = {"face", "qr", "finger_print", "features"}
+SINGLE_LINE_FIELDS = {"id", "name", "dob", "gender", "nationality", "expire_date", "issue_date"}
+MULTI_LINE_FIELDS = {"origin_place", "current_place"}
+
 # =====================================================
 # FASTAPI
 # =====================================================

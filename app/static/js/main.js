@@ -72,9 +72,9 @@ detectBtn.addEventListener("click", async function () {
 
         detectBtn.disabled = false;
 
-        if (!result.success) {
+        if (!response.ok || !result.success) {
 
-            alert("OCR thất bại.");
+            alert(result.detail || "OCR thất bại.");
 
             return;
 
@@ -119,6 +119,12 @@ detectBtn.addEventListener("click", async function () {
 
         document.getElementById("expire_date").innerText =
             result.data.expire_date || "";
+
+        document.getElementById("issue_date").innerText =
+            result.data.issue_date || "";
+
+        document.getElementById("qr").innerText =
+            result.data.qr || "";
 
     }
 
@@ -167,6 +173,10 @@ clearBtn.addEventListener("click", function () {
         "current_place",
 
         "expire_date",
+
+        "issue_date",
+
+        "qr",
 
     ];
 

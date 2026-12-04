@@ -76,6 +76,16 @@ class OCRResponse(BaseModel):
 
     success: bool
 
+    card_image: str = Field(
+        default="",
+        description="URL ảnh thẻ CCCD đã nắn phẳng"
+    )
+
+    face_image: str = Field(
+        default="",
+        description="URL ảnh chân dung trích xuất"
+    )
+
     data: OCRData
 
 

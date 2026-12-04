@@ -12,7 +12,9 @@ opencv-python
 numpy
 Pillow
 
-pyzbar
+zxing-cpp
+rapidfuzz
+vietnam-provinces==0.6.0
 
 pandas
 openpyxl
